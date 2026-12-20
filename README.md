@@ -22,8 +22,8 @@
 |---|---|---|---|---|
 | 企業違約率（整體與 9 產業） | `ban_default.CSV`、`ban_default_industry.CSV` | 聯徵中心，競賽提供 | 2021/1–2025/7，月 | 非公開，經同意放入 |
 | 企業信用評分（整體與 9 產業） | `ban_score.CSV`、`ban_score_industry.CSV` | 聯徵中心，競賽提供 | 2021/1–2026/7，月 | 非公開，經同意放入 |
-| 各產業企業借款家數 | `OpenData/corporate_loan_industry.csv`（說明：`instruction_industry.doc`） | 聯徵中心開放資料 | 2012/5–2026/7，月 | 公開 |
-| 各產業資產、負債、淨利總和 | `OpenData/ASSET_AMT.csv`、`DEBT_AMT.csv`、`NI_AMT.csv`（說明：`Instruction_Asset.docx` 等） | 聯徵中心開放資料 | 2012–2024，年 | 公開 |
+| 各產業企業借款家數 | `OpenData/corporate_loan_industry.csv`（說明：`instruction_industry.doc`） | 聯徵中心 [OpenData 專區](https://www.jcic.org.tw/main_ch/download_page.aspx?uid=213&pid=190) | 2012/5–2026/7，月 | 公開 |
+| 各產業資產、負債、淨利總和 | `OpenData/ASSET_AMT.csv`、`DEBT_AMT.csv`、`NI_AMT.csv`（說明：`Instruction_Asset.docx` 等） | 聯徵中心 [OpenData 專區](https://www.jcic.org.tw/main_ch/download_page.aspx?uid=213&pid=190) | 2012–2024，年 | 公開 |
 | 110 年產業關聯表：63 部門生產者價格交易表、國內關聯程度表 | `經濟部指數/f110c16.xml`、`f110c23.xml` | 行政院主計總處；政府資料開放平臺 [173529](https://data.gov.tw/dataset/173529)、[173541](https://data.gov.tw/dataset/173541) | 2021，靜態 | 公開 |
 | 公司登記家數及實收資本額異動（按行業別） | `公司登記家數及實收資本額異動─按行業別分/YYYYMM.csv` | 經濟部；政府資料開放平臺 [9347](https://data.gov.tw/dataset/9347) | 2011/12–2026/10，月 | 公開 |
 
