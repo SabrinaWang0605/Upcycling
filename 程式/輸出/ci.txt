@@ -1,0 +1,13 @@
+## Relief exposure effect per 1 SD of E1 on post-exit change (2022H2-2025H1 minus 2021H1), 95% RI CI
+  [probit] slope=-0.017  CI=[-0.061, +0.026]   mean change=0.200
+  [probit|+baseDR] slope=+0.047  CI=[-0.021, +0.117]
+  [pp    ] slope=+0.075  CI=[-0.022, +0.168]   mean change=0.413
+  [pp    |+baseDR] slope=+0.138  CI=[-0.059, +0.336]
+
+## Decomposition of the post-exit change (probit) across the 9 industries
+  common (mean) = 0.200; industry-specific sd = 0.052
+  share of sum of squared changes due to common part = 0.937
+  share of industry-specific variance explained by E1 (R2) = 0.112
+  E1 range in SD units: -1.18 .. +1.80; implied max-min effect at CI bounds:
+    tau=-0.061: (max-min) effect = -0.182 probit vs common 0.200
+    tau=+0.026: (max-min) effect = +0.078 probit vs common 0.200

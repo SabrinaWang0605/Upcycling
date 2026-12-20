@@ -1,0 +1,4 @@
+control = level dissolution trend 2012-2017: effect=-0.042 p=0.13 CI=[-0.101,+0.015]  corr(trend, E1)=+0.75  corr(trend, outcome)=+0.03
+control = level dissolution trend 2012-2019: effect=-0.034 p=0.22 CI=[-0.094,+0.027]  corr(trend, E1)=+0.74  corr(trend, outcome)=-0.04
+control = log dissolution trend 2012-2017: effect=-0.014 p=0.71 CI=[-0.104,+0.079]  corr(trend, E1)=+0.87  corr(trend, outcome)=-0.31
+control = log dissolution trend 2012-2019: effect=-0.034 p=0.25 CI=[-0.098,+0.030]  corr(trend, E1)=+0.76  corr(trend, outcome)=-0.07

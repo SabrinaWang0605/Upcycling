@@ -1,0 +1,39 @@
+## 1. Pre-COVID fundamentals by industry (JCIC OpenData, firms with financial statements)
+        E1  lev17-19  ROA17-19  sdROA12-19   DDproxy  DR_2021H1
+民生  0.1233    0.3963    0.0507      0.0079   76.1612     0.4856
+金屬 -0.0217    0.4882    0.0316      0.0103   49.7666     0.3171
+非金  0.0206    0.4938    0.0498      0.0173   29.2736     0.3494
+器械  0.0297    0.4649    0.0459      0.0099   53.9752     0.4397
+批發  0.1636    0.5824    0.0393      0.0024  174.6557     0.7473
+零售  0.3334    0.5674    0.0544      0.0179   24.1594     0.8280
+電子  0.0499    0.4621    0.0611      0.0153   35.0656     0.4849
+服務  0.3607    0.5473    0.0287      0.0040  112.5053     0.8940
+營建  0.1041    0.6518    0.0210      0.0058   59.8264     0.7119
+years available: 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024
+
+correlations (exact RI p):
+  lev17-19    vs DR_2021H1: r=+0.665 (p=0.052)   vs E1: r=+0.397 (p=0.291)
+  ROA17-19    vs DR_2021H1: r=-0.291 (p=0.437)   vs E1: r=-0.093 (p=0.807)
+  sdROA12-19  vs DR_2021H1: r=-0.390 (p=0.287)   vs E1: r=-0.188 (p=0.619)
+  DDproxy     vs DR_2021H1: r=+0.461 (p=0.219)   vs E1: r=+0.308 (p=0.441)
+  E1 vs DR_2021H1: r=+0.914 (p=0.000)
+
+## 2. Effect of 1 SD relief exposure on post-exit change (post = cohorts 2022/7-2025/6); slope, p, 95% CI
+  [probit] base 2021/1 only     no control: -0.013 p=0.59 CI=[-0.073,+0.046]   +same-window DR: +0.080 p=0.05 CI=[+0.001,+0.158]
+  [probit] base 2021/1-3        no control: -0.015 p=0.50 CI=[-0.065,+0.035]   +same-window DR: +0.062 p=0.11 CI=[-0.018,+0.140]
+  [probit] base 2021H1          no control: -0.017 p=0.38 CI=[-0.061,+0.026]   +same-window DR: +0.047 p=0.15 CI=[-0.021,+0.117]
+  [probit] base 2021 full year  no control: -0.027 p=0.16 CI=[-0.067,+0.013]   +same-window DR: +0.038 p=0.23 CI=[-0.030,+0.105]
+  [pp    ] base 2021/1 only     no control: +0.084 p=0.15 CI=[-0.036,+0.204]   +same-window DR: +0.213 p=0.05 CI=[+0.006,+0.418]
+  [pp    ] base 2021/1-3        no control: +0.081 p=0.13 CI=[-0.026,+0.184]   +same-window DR: +0.171 p=0.10 CI=[-0.042,+0.382]
+  [pp    ] base 2021H1          no control: +0.075 p=0.12 CI=[-0.022,+0.168]   +same-window DR: +0.138 p=0.15 CI=[-0.058,+0.336]
+  [pp    ] base 2021 full year  no control: +0.052 p=0.21 CI=[-0.036,+0.140]   +same-window DR: +0.107 p=0.24 CI=[-0.090,+0.304]
+
+## 3. Base 2021H1 outcome, controlling for pre-COVID fundamentals instead of 2021H1 DR
+  [probit] + lev17-19   : -0.008 p=0.71 CI=[-0.049,+0.033]
+  [probit] + ROA17-19   : -0.015 p=0.40 CI=[-0.055,+0.022]
+  [probit] + sdROA12-19 : -0.013 p=0.47 CI=[-0.051,+0.026]
+  [probit] + DDproxy    : -0.012 p=0.51 CI=[-0.056,+0.032]
+  [pp    ] + lev17-19   : +0.085 p=0.09 CI=[-0.014,+0.182]
+  [pp    ] + ROA17-19   : +0.080 p=0.06 CI=[-0.002,+0.160]
+  [pp    ] + sdROA12-19 : +0.085 p=0.05 CI=[+0.000,+0.170]
+  [pp    ] + DDproxy    : +0.085 p=0.10 CI=[-0.018,+0.184]

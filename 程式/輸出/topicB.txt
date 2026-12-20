@@ -1,0 +1,92 @@
+## 0. Table checks: max |output row - input col| / output = 0.00e+00
+min domestic coefficient = 0.00e+00 (should be ~0); total intermediate use 2021 = 24.2 兆元
+domestic share of intermediate inputs = 0.701; cells where Zd > Ztot*1.01: 0
+
+## 1. Group totals (2021, NT$ 兆)
+    output  export/output  privcons/output  GFCF/output  domestic_input/output  imported_input/output
+民生   2.403          0.339            0.422        0.017                  0.506                  0.230
+金屬   3.507          0.290            0.012        0.028                  0.560                  0.220
+非金   5.121          0.360            0.053        0.000                  0.466                  0.319
+器械   2.938          0.526            0.137        0.457                  0.498                  0.264
+批發   3.642          0.301            0.264        0.069                  0.220                  0.028
+零售   1.592          0.014            0.671        0.034                  0.225                  0.041
+電子   7.641          0.746            0.038        0.057                  0.337                  0.237
+服務   8.712          0.144            0.276        0.146                  0.323                  0.073
+營建   2.929          0.000            0.002        0.696                  0.561                  0.083
+其他   6.964          0.028            0.430        0.001                  0.249                  0.091
+63-sector members of 99其他: 01_農產品, 02_畜牧產品, 03_林產品, 04_漁產品, 05_礦產品, 31_電力及蒸汽, 32_燃氣, 33_自來水, 48_金融服務, 49_保險, 50_證券期貨及金融輔助, 52_住宅服務, 56_公共行政及國防；強制性社會安全, 62_家事服務
+
+## 2a. Supplier matrix: % of column-industry's intermediate inputs bought from row-industry (domestic only)
+      民生    金屬    非金    器械    批發    零售    電子    服務    營建
+民生  19.4   0.8   0.9   0.5   0.5   0.3   1.6   7.0   2.2
+金屬   5.1  48.1   0.9  18.4   0.1   0.1   1.5   1.2  22.4
+非金   9.3   4.4  40.7   4.1  11.1   7.4   4.1  11.8  14.3
+器械   1.5   0.6   0.3  22.9   0.3   0.4   0.4   3.0   8.1
+批發   7.9   6.5   4.1   7.5   4.0   9.5   3.2   7.9   7.4
+零售   2.6   1.2   1.1   2.4   0.7   0.5   0.4   4.5   3.2
+電子   0.4   0.0   0.0   2.6   0.2   0.0  39.6   3.5   1.1
+服務   5.2   4.9   3.6   3.6  42.8  24.4   2.5  29.1  14.6
+營建   0.9   0.8   0.6   0.9  14.5  24.3   0.6   6.6   6.0
+其他  16.3   4.4   7.1   2.6  14.3  17.8   4.6   7.1   7.7
+
+## 2b. Customer matrix: % of row-industry's output sold to column-industry as intermediate input
+      民生    金屬    非金    器械   批發   零售    電子    服務    營建   其他  final+exp
+民生  14.3   0.9   1.5   0.5  0.2  0.1   2.9  10.0   1.7  6.2       61.7
+金屬   2.6  37.6   1.0  11.7  0.0  0.0   1.9   1.2  12.1  0.2       31.7
+非金   3.2   2.4  32.0   1.8  2.0  0.6   3.6   8.0   5.3  1.7       39.6
+器械   0.9   0.5   0.4  17.4  0.1  0.1   0.7   3.5   5.2  0.6       70.6
+批發   3.9   4.9   4.5   4.6  1.0  1.1   3.9   7.5   3.8  1.4       63.4
+零售   2.9   2.0   2.8   3.4  0.4  0.1   1.2   9.7   3.8  1.8       71.8
+電子   0.1   0.0   0.0   0.8  0.0  0.0  22.7   1.6   0.3  0.0       74.5
+服務   1.1   1.5   1.7   0.9  4.4  1.2   1.3  11.5   3.2  4.2       69.1
+營建   0.6   0.7   0.8   0.7  4.5  3.5   1.0   7.7   3.9  6.8       69.8
+
+## 2c. Top 15 off-diagonal domestic flows among the 9 JCIC industries (flow in NT$ 10億)
+supplier customer  flow_億x10  %cust_inputs  %supp_output
+      金屬       營建     423.37         22.44         12.07
+      金屬       器械     410.81         18.35         11.71
+      非金       服務     407.38         11.82          7.95
+      服務       批發     386.81         42.76          4.44
+      服務       營建     275.18         14.58          3.16
+      批發       服務     271.58          7.88          7.46
+      非金       營建     270.58         14.34          5.28
+      民生       服務     240.04          6.96          9.99
+      營建       服務     226.75          6.58          7.74
+      非金       電子     181.96          4.15          3.55
+      批發       金屬     178.45          6.52          4.90
+      批發       器械     168.00          7.50          4.61
+      批發       非金     164.62          4.09          4.52
+      非金       民生     164.50          9.31          3.21
+      零售       服務     154.18          4.47          9.69
+
+## 3. QAP (all 9! node relabelings): corr of residual default correlations with pair characteristics
+  [levels     ] IO link (sym flow/output)    r=+0.189  QAP p=0.270
+  [levels     ] IO link (max share)          r=+0.349  QAP p=0.036
+  [levels     ] export similarity            r=+0.249  QAP p=0.129
+  [levels     ] consumer-demand similarity   r=+0.053  QAP p=0.786
+  [levels     ] IO link (sym) | export sim   partial r=+0.109  QAP p=0.524
+  [levels     ] IO link (max) | export sim   partial r=+0.285  QAP p=0.086
+  [12m changes] IO link (sym flow/output)    r=+0.196  QAP p=0.306
+  [12m changes] IO link (max share)          r=+0.416  QAP p=0.018
+  [12m changes] export similarity            r=+0.325  QAP p=0.077
+  [12m changes] consumer-demand similarity   r=+0.007  QAP p=0.972
+  [12m changes] IO link (sym) | export sim   partial r=+0.088  QAP p=0.634
+  [12m changes] IO link (max) | export sim   partial r=+0.335  QAP p=0.054
+
+## 4. Shock propagation: own exposure vs network exposure (exact RI permuting the shock across industries)
+  relief E1 via suppliers -> dPOST probit          own=-0.135(p=0.45)  network=+0.418(p=0.50)  corr(own,net)=-0.00
+  relief E1 via customers -> dPOST probit          own=-0.157(p=0.39)  network=-0.336(p=0.68)  corr(own,net)=-0.15
+  relief E1 via suppliers -> dPOST pp              own=+0.585(p=0.15)  network=+1.071(p=0.73)  corr(own,net)=-0.00
+  relief E1 via customers -> dPOST pp              own=+0.568(p=0.23)  network=-0.252(p=0.81)  corr(own,net)=-0.15
+  network exposure values (E1 via suppliers / via customers):
+  民生:+0.130/+0.226  金屬:+0.183/+0.081  非金:+0.218/+0.169  器械:+0.082/+0.174  批發:+0.249/+0.124  零售:+0.197/+0.171  電子:+0.131/+0.231  服務:+0.106/+0.110  營建:+0.108/+0.249
+
+  export exposure: direct export share / indirect (1-step via customers' exports)
+  民生:0.34/0.096  金屬:0.29/0.199  非金:0.36/0.186  器械:0.53/0.108  批發:0.30/0.111  零售:0.01/0.068  電子:0.75/0.176  服務:0.14/0.058  營建:0.00/0.043
+  export slump (22H2-23H1 vs 21)       direct=-0.023(p=0.86)  indirect=+0.860(p=0.07)  y=民生:+0.182 金屬:+0.276 非金:+0.171 器械:+0.140 批發:+0.153 零售:+0.196 電子:+0.252 服務:+0.093 營建:+0.110
+  2025 tariff (25/4-7 vs 23/7-24/3)    direct=+0.047(p=0.49)  indirect=-0.370(p=0.16)  y=民生:+0.000 金屬:-0.055 非金:+0.014 器械:-0.001 批發:+0.015 零售:+0.040 電子:+0.042 服務:+0.004 營建:+0.044
+
+## 5. y_jt = a_j + g_t + rho*y_j,t-12 + beta*(W y)_j,t-12 ; placebo = 20,000 random relabelings of W
+  supplier W (upstream distress -> downstream)   rho=-0.242 beta=+0.055  placebo p(|beta|)=0.905  placebo beta mean=-0.038 sd=0.502
+  customer W (downstream distress -> upstream)   rho=-0.354 beta=-0.891  placebo p(|beta|)=0.078  placebo beta mean=-0.039 sd=0.497
+  obs per industry = 43; months 2022-01..2025-07

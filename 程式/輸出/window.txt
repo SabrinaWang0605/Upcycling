@@ -1,0 +1,31 @@
+## 1. Exposure window (borrower growth from 2019/12 to END, minus scaled 2017/12-2019/12 trend)
+   control = leverage 2017-19 avg; outcome probit / pp; slope per 1 SD, Freedman-Lane p, 95% CI
+  end 2020-06: probit -0.005 p=0.82 CI=[-0.047,+0.036] | pp +0.088 p=0.08 | corr with DR2021H1=+0.90, with main E1=+0.99
+  end 2020-12: probit -0.006 p=0.79 CI=[-0.048,+0.036] | pp +0.091 p=0.07 | corr with DR2021H1=+0.92, with main E1=+1.00
+  end 2021-06: probit -0.008 p=0.70 CI=[-0.049,+0.033] | pp +0.086 p=0.09 | corr with DR2021H1=+0.92, with main E1=+1.00
+  end 2021-12: probit -0.008 p=0.71 CI=[-0.049,+0.033] | pp +0.085 p=0.09 | corr with DR2021H1=+0.91, with main E1=+1.00
+  end 2022-06: probit -0.008 p=0.68 CI=[-0.048,+0.031] | pp +0.081 p=0.10 | corr with DR2021H1=+0.90, with main E1=+1.00
+  pre-trend from 2016/12 instead of 2017/12 (end 2021-12):
+    probit -0.005 p=0.83 CI=[-0.048,+0.038]
+
+## 2. Years used for pre-COVID controls (exposure = main E1, end 2021-12)
+  2019 only leverage: probit -0.007 p=0.74 CI=[-0.053,+0.038]  corr(ctrl, DR2021H1)=+0.71
+  2019 only ROA     : probit -0.017 p=0.37 CI=[-0.060,+0.025]  corr(ctrl, DR2021H1)=-0.10
+  2017-19   leverage: probit -0.008 p=0.71 CI=[-0.049,+0.033]  corr(ctrl, DR2021H1)=+0.66
+  2017-19   ROA     : probit -0.015 p=0.40 CI=[-0.055,+0.022]  corr(ctrl, DR2021H1)=-0.29
+  2015-19   leverage: probit -0.007 p=0.71 CI=[-0.049,+0.033]  corr(ctrl, DR2021H1)=+0.66
+  2015-19   ROA     : probit -0.015 p=0.41 CI=[-0.056,+0.024]  corr(ctrl, DR2021H1)=-0.30
+  2012-19   leverage: probit -0.009 p=0.64 CI=[-0.050,+0.032]  corr(ctrl, DR2021H1)=+0.61
+  2012-19   ROA     : probit -0.019 p=0.31 CI=[-0.059,+0.021]  corr(ctrl, DR2021H1)=-0.09
+
+## 3. Why not 2020-2021 fundamentals: change in leverage / ROA 2019 -> 2021 by industry
+    lev2019  lev2021  ROA2019  ROA2021     E1
+民生    0.397    0.396    0.041    0.045  0.123
+金屬    0.501    0.466    0.021    0.080 -0.022
+非金    0.497    0.488    0.038    0.059  0.021
+器械    0.473    0.457    0.033    0.054  0.030
+批發    0.587    0.575    0.036    0.061  0.164
+零售    0.634    0.635    0.038    0.050  0.333
+電子    0.464    0.472    0.054    0.100  0.050
+服務    0.574    0.507    0.029    0.117  0.361
+營建    0.682    0.677    0.022    0.026  0.104

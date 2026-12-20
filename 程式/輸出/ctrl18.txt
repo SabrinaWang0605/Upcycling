@@ -1,0 +1,13 @@
+leverage 2015-2018: effect=-0.008 p=0.68 CI=[-0.048,+0.032]  corr(ctrl, DR2021H1)=+0.63
+leverage 2016-2018: effect=-0.008 p=0.66 CI=[-0.047,+0.031]  corr(ctrl, DR2021H1)=+0.63
+leverage 2017-2019: effect=-0.008 p=0.71 CI=[-0.049,+0.033]  corr(ctrl, DR2021H1)=+0.66
+ROA      2015-2018: effect=-0.015 p=0.43 CI=[-0.055,+0.024]  corr(ctrl, DR2021H1)=-0.33
+ROA      2016-2018: effect=-0.013 p=0.45 CI=[-0.051,+0.023]  corr(ctrl, DR2021H1)=-0.39
+ROA      2017-2019: effect=-0.015 p=0.40 CI=[-0.055,+0.022]  corr(ctrl, DR2021H1)=-0.29
+
+## Main spec (leverage 2016-2018) as shares: point 0.15% / CI upper 2.25% of total SS; point 2.4% / CI upper 35.7% of industry-specific SS
+
+## Rate channel: corr(post-exit probit rise, pre-pandemic leverage), exact RI over 9! permutations
+  leverage 2015-2018: r=-0.56 p=0.12
+  leverage 2016-2018: r=-0.57 p=0.11
+  leverage 2017-2019: r=-0.54 p=0.13

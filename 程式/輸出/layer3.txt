@@ -1,0 +1,22 @@
+## Cross-section: common mean=0.200, industry sd=0.052; common share=93.7%, industry-specific share=6.3%
+u by industry: 民生:+0.031 金屬:+0.096 非金:+0.010 器械:-0.024 批發:-0.020 零售:+0.042 電子:+0.012 服務:-0.068 營建:-0.080
+
+## (a) Spatial spillover of industry-specific changes, u = rho W u + e  (placebo: all 9! relabelings of W)
+  supplier W   rho=-0.623  explains 16.6% of industry-specific = 1.05% of total | placebo median 1.00%, 95th pct 2.45% of total; p=0.482
+  customer W   rho=-0.995  explains 21.6% of industry-specific = 1.36% of total | placebo median 0.92%, 95th pct 2.45% of total; p=0.319
+  symmetric W  rho=-0.995  explains 40.6% of industry-specific = 2.56% of total | placebo median 1.27%, 95th pct 2.66% of total; p=0.064
+
+## (b) Export-demand shock through customers: u ~ direct export share + indirect (1-step via customers' exports)
+  direct b=-0.085 (p=0.47), indirect b=+0.853 (p=0.05)
+  indirect (supply-chain) part explains 2.90% of total (46.1% of industry-specific); direct part 0.48%; both together 3.22% (51.1%)
+  indirect export exposure: 民生:0.096 金屬:0.199 非金:0.186 器械:0.108 批發:0.111 零售:0.068 電子:0.176 服務:0.058 營建:0.043
+
+## (c) Relief exposure transmitted through the network: u ~ own E1 + W E1 (exact RI permuting E1)
+  supplier W   network b=+0.054 (p=0.50); network part = 1.20% of total
+  customer W   network b=-0.043 (p=0.68); network part = 0.76% of total
+
+## Panel: 12-month probit changes, months 2022-01..2025-07
+  shares of total SS (around 0): grand mean 31.2%, month effects 29.2%, industry effects 1.8%, residual 37.8%
+  supplier W   rho=-0.367  explains 3.2% of residual = 1.19% of total | placebo median 5.09%, 95th 9.94%; p=0.980
+  customer W   rho=-0.978  explains 14.5% of residual = 5.48% of total | placebo median 5.00%, 95th 9.20%; p=0.425
+  symmetric W  rho=-0.581  explains 8.8% of residual = 3.33% of total | placebo median 6.80%, 95th 10.32%; p=0.893

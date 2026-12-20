@@ -1,0 +1,11 @@
+## Export regression u ~ direct + indirect export exposure, dropping one industry at a time (exact RI)
+  drop none: direct b -0.085  indirect b +0.85 p=0.045
+  drop 民生  : direct b -0.107  indirect b +0.96 p=0.029
+  drop 金屬  : direct b -0.032  indirect b +0.53 p=0.371
+  drop 非金  : direct b -0.120  indirect b +1.13 p=0.015
+  drop 器械  : direct b -0.088  indirect b +0.86 p=0.093
+  drop 批發  : direct b -0.084  indirect b +0.85 p=0.068
+  drop 零售  : direct b -0.033  indirect b +0.86 p=0.047
+  drop 電子  : direct b -0.081  indirect b +0.85 p=0.068
+  drop 服務  : direct b -0.085  indirect b +0.77 p=0.082
+  drop 營建  : direct b -0.112  indirect b +0.74 p=0.064

@@ -1,0 +1,59 @@
+check pp no control b: recomputed +0.0748 vs reported +0.0750 -> OK
+check pp no control p: recomputed +0.1218 vs reported +0.1200 -> OK
+check pp no control lo: recomputed -0.0220 vs reported -0.0220 -> OK
+check pp no control hi: recomputed +0.1680 vs reported +0.1680 -> OK
+check probit no control b: recomputed -0.0174 vs reported -0.0170 -> OK
+check probit no control p: recomputed +0.3758 vs reported +0.3800 -> OK
+check probit no control lo: recomputed -0.0610 vs reported -0.0610 -> OK
+check probit no control hi: recomputed +0.0260 vs reported +0.0260 -> OK
+check probit + leverage 2016-18 b: recomputed -0.0081 vs reported -0.0080 -> OK
+check probit + leverage 2016-18 p: recomputed +0.6622 vs reported +0.6600 -> OK
+check probit + leverage 2016-18 lo: recomputed -0.0470 vs reported -0.0470 -> OK
+check probit + leverage 2016-18 hi: recomputed +0.0310 vs reported +0.0310 -> OK
+check fig1 ratio 民生: recomputed +1.9098 vs reported +1.9100 -> OK
+check fig1 ratio 金屬: recomputed +2.3603 vs reported +2.3600 -> OK
+check fig1 ratio 非金: recomputed +1.8434 vs reported +1.8430 -> OK
+check fig1 ratio 器械: recomputed +1.6632 vs reported +1.6630 -> OK
+check fig1 ratio 批發: recomputed +1.6221 vs reported +1.6220 -> OK
+check fig1 ratio 零售: recomputed +1.8890 vs reported +1.8890 -> OK
+check fig1 ratio 電子: recomputed +1.8256 vs reported +1.8260 -> OK
+check fig1 ratio 服務: recomputed +1.4239 vs reported +1.4240 -> OK
+check fig1 ratio 營建: recomputed +1.3868 vs reported +1.3870 -> OK
+fig1: end-of-sample order (high to low): 零售, 服務, 批發, 營建, 平均, 民生, 器械, 電子, 金屬, 非金; mean probit -2.552 -> -2.353
+saved fig1_產業違約率走勢
+check common share: recomputed +93.6987 vs reported +93.7000 -> OK
+fig2: common 93.7%, relief point 0.15% upper 2.25%, SAR [1.05, 1.36, 2.56] (median [1.0, 0.92, 1.27], p [0.482, 0.319, 0.064]), export 2.9% p=0.05, relief via network [1.2, 0.76] p [0.5, 0.68]
+saved fig2_三層分解
+saved fig3_紓困暴露與違約上升
+fig4:
+   period      b      p     lo     hi
+0  2021H2  0.021  0.239 -0.018  0.060
+1  2022H1  0.026  0.348 -0.034  0.086
+2  2022H2 -0.005  0.842 -0.057  0.045
+3  2023H1 -0.014  0.488 -0.058  0.029
+4  2023H2 -0.018  0.391 -0.063  0.026
+5  2024H1 -0.010  0.673 -0.064  0.042
+6  2024H2  0.004  0.839 -0.037  0.046
+7  2025H1 -0.006  0.686 -0.036  0.025
+8   退場後合併 -0.008  0.662 -0.047  0.031
+saved fig4_紓困效果逐半年
+fig5 B1. Industry ROA: joint p=0.374
+fig5 B2. Industry leverage: joint p=0.254
+fig5 A3. New company formation: joint p=0.351
+fig5 A2. log dissolution rate: joint p=0.045
+saved fig5_疫情前趨勢檢定
+check indirect export slope: recomputed +0.8529 vs reported +0.8530 -> OK
+fig6 edges (supplier -> user, share of user's inputs): 金屬->器械 0.184, 金屬->營建 0.224, 非金->批發 0.111, 非金->服務 0.118, 非金->營建 0.143, 服務->批發 0.428, 服務->零售 0.244, 服務->營建 0.146, 營建->批發 0.145, 營建->零售 0.243
+  label '器械': nearest point = '器械'
+  label '服務': nearest point = '服務'
+  label '營建': nearest point = '營建'
+  label '批發': nearest point = '批發'
+  label '電子': nearest point = '電子'
+  label '民生': nearest point = '民生'
+  label '金屬': nearest point = '金屬'
+  label '非金': nearest point = '非金'
+  label '零售': nearest point = '零售'
+saved fig6_供應鏈網絡與出口衝擊
+figD1: trend 0.0205, post (trend-adjusted) ('-0.131', '0.010'), post (raw) ('0.013', '0.704')
+saved figD1_長期解散率與疫情前趨勢
+done

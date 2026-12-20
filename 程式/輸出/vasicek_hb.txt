@@ -1,0 +1,60 @@
+## 0. Data: probit change post minus base, main design vs the non-overlapping phases (raw, noise included)
+    y_main  y_phases  binomial_sd
+民生   0.231     0.235        0.045
+金屬   0.296     0.299        0.043
+非金   0.211     0.220        0.044
+器械   0.176     0.193        0.039
+批發   0.180     0.182        0.015
+零售   0.243     0.248        0.027
+電子   0.212     0.219        0.072
+服務   0.133     0.133        0.018
+營建   0.120     0.125        0.020
+mean: main 0.200, phases 0.206; corr 1.00; common share (report formula): main 93.7%, phases 94.0%
+OLS on the phase-average y: beta (per SD of E1, leverage 2016-18 controlled) -0.010, gamma -0.028
+
+## 1. Hyperparameters (6 phases pooled; median [95% interval])
+tau (industry-specific SD, probit) +0.040 [+0.003, +0.118]; s (extra noise) +0.011 [+0.001, +0.033]; P(tau > 0.25) 0.000
+
+## 2. Common factor (Vasicek single factor, same loading for all industries)
+  C_2023 (probit change vs 2021): +0.198 [+0.145, +0.251]
+  C_2024 (probit change vs 2021): +0.199 [+0.143, +0.252]
+  C_2025 (probit change vs 2021): +0.217 [+0.155, +0.279]
+  mu (mean persistent change) +0.205 [+0.169, +0.239]; industry SD +0.051 [+0.022, +0.084]
+  common share 94.1% [86.3%, 98.7%]; P(common share > 90%) 0.88
+
+## 3. Relief and leverage
+  beta (relief, per SD of E1) -0.010 [-0.057, +0.040]; P(beta > 0) 0.32
+  relief as shares (report formula): point 0.21% / upper 3.63% of total SS; point 3.7% / upper 61.9% of industry-specific SS
+  (main design, ctrl18.txt: effect -0.008, CI [-0.047, +0.031]; shares 0.15% / 2.25% and 2.4% / 35.7%)
+  gamma (leverage 2016-18, per SD) -0.031 [-0.079, +0.018]; P(gamma > 0) 0.09
+
+## 4. Industry-specific deviation u_i = ybar_i - mu (shrunk)
+    post_mean   lo90   hi90  P(u>0)  raw_phases  main_design
+民生      0.046 -0.021  0.111   0.880       0.029        0.031
+金屬      0.048 -0.009  0.119   0.913       0.093        0.096
+非金      0.011 -0.058  0.078   0.649       0.014        0.010
+器械      0.016 -0.051  0.069   0.706      -0.013       -0.024
+批發     -0.027 -0.066  0.013   0.126      -0.024       -0.020
+零售      0.005 -0.056  0.074   0.530       0.043        0.042
+電子      0.027 -0.044  0.095   0.783       0.013        0.012
+服務     -0.056 -0.106 -0.007   0.032      -0.073       -0.068
+營建     -0.069 -0.122 -0.018   0.014      -0.081       -0.080
+
+## 5. By phase (base month 2021/m; median)
+  m=1: common 93.6%  beta -0.004  P(beta>0) 0.44  tau 0.052  s 0.009
+  m=2: common 94.5%  beta -0.007  P(beta>0) 0.36  tau 0.042  s 0.009
+  m=3: common 94.8%  beta -0.011  P(beta>0) 0.29  tau 0.036  s 0.009
+  m=4: common 93.7%  beta -0.009  P(beta>0) 0.33  tau 0.041  s 0.013
+  m=5: common 94.3%  beta -0.011  P(beta>0) 0.29  tau 0.035  s 0.015
+  m=6: common 93.6%  beta -0.017  P(beta>0) 0.20  tau 0.036  s 0.013
+
+## 6. Sensitivity (pooled)
+  tau uniform              common 93.7% [85.4%, 98.6%]  beta -0.009 [-0.064, +0.047]  P(beta>0) 0.34  relief share upper 4.95%  tau 0.046
+  tau half-Cauchy(0.025)   common 95.1% [88.4%, 99.0%]  beta -0.010 [-0.047, +0.031]  P(beta>0) 0.28  relief share upper 2.13%  tau 0.025
+  no binomial variance     common 94.2% [85.6%, 99.0%]  beta -0.010 [-0.061, +0.045]  P(beta>0) 0.34  relief share upper 4.51%  tau 0.043
+
+## 7. Vasicek reading: base PD 0.55%, Basel corporate rho at that PD 0.211
+  common probit shift mu = sqrt(rho)/sqrt(1-rho) * (fall of the systematic factor, in SD)
+  rho 0.120: systematic factor fell by 0.55 [0.46, 0.65] SD
+  rho 0.211: systematic factor fell by 0.40 [0.33, 0.46] SD
+  rho 0.240: systematic factor fell by 0.36 [0.30, 0.43] SD

@@ -1,0 +1,27 @@
+## Control measured in year X: probit effect of 1 SD relief exposure (Freedman-Lane p); corr of control with outcome and with E1
+  2019 leverage: effect=-0.007 p=0.74  corr(ctrl, outcome)=-0.47  corr(ctrl, E1)=+0.50
+  2019 ROA     : effect=-0.017 p=0.37  corr(ctrl, outcome)=+0.15  corr(ctrl, E1)=-0.00
+  2020 leverage: effect=-0.006 p=0.78  corr(ctrl, outcome)=-0.47  corr(ctrl, E1)=+0.53
+  2020 ROA     : effect=-0.017 p=0.38  corr(ctrl, outcome)=+0.01  corr(ctrl, E1)=-0.10
+  2021 leverage: effect=-0.010 p=0.62  corr(ctrl, outcome)=-0.41  corr(ctrl, E1)=+0.41
+  2021 ROA     : effect=-0.019 p=0.35  corr(ctrl, outcome)=+0.04  corr(ctrl, E1)=+0.22
+  2022 leverage: effect=-0.014 p=0.48  corr(ctrl, outcome)=-0.30  corr(ctrl, E1)=+0.30
+  2022 ROA     : effect=-0.015 p=0.50  corr(ctrl, outcome)=-0.24  corr(ctrl, E1)=+0.45
+  2023 leverage: effect=-0.014 p=0.48  corr(ctrl, outcome)=-0.27  corr(ctrl, E1)=+0.33
+  2023 ROA     : effect=-0.017 p=0.40  corr(ctrl, outcome)=-0.11  corr(ctrl, E1)=+0.22
+  2024 leverage: effect=-0.016 p=0.45  corr(ctrl, outcome)=-0.21  corr(ctrl, E1)=+0.30
+  2024 ROA     : effect=-0.014 p=0.48  corr(ctrl, outcome)=-0.33  corr(ctrl, E1)=+0.28
+
+## Do post-exit fundamentals move with the outcome? change 2019 -> 2023
+  dleverage 19->23 vs outcome: r=+0.34 p=0.37;  vs E1: r=-0.27 p=0.48
+  dROA 19->23 vs outcome: r=-0.22 p=0.57;  vs E1: r=+0.27 p=0.48
+    dlev19_23  dROA19_23  outcome_probit     E1
+民生     -0.005     -0.002           0.231  0.123
+金屬     -0.031     -0.002           0.296 -0.022
+非金      0.065     -0.042           0.211  0.021
+器械     -0.045      0.010           0.176  0.030
+批發     -0.016      0.008           0.180  0.164
+零售      0.021      0.004           0.243  0.333
+電子     -0.034      0.025           0.212  0.050
+服務     -0.096      0.010           0.133  0.361
+營建     -0.010      0.005           0.120  0.104

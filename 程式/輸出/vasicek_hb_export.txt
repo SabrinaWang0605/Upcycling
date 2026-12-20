@@ -1,0 +1,28 @@
+## 0. Check: relief model (E1, leverage) through this code
+  beta -0.010 [-0.057, +0.040], P(beta>0) 0.32  (vasicek_hb.txt: -0.010 [-0.057, +0.040], 0.32)
+
+## 1. Export regression u ~ direct + indirect, OLS with exact RI (layer3.py formula)
+  main design (layer3.txt)           direct -0.085  indirect +0.853 (p=0.045)  indirect share 2.90% of total (46.1% of industry-specific); both 3.22%
+  phase average (raw, no shrinkage)  direct -0.074  indirect +0.838 (p=0.052)  indirect share 2.66% of total (44.1% of industry-specific); both 3.07%
+  by phase (indirect b, p): m=1: +0.53 (0.41)  m=2: +0.75 (0.14)  m=3: +0.77 (0.10)  m=4: +1.15 (0.01)  m=5: +0.87 (0.04)  m=6: +0.95 (0.04)
+
+## 2. Vasicek + hierarchical Bayes, theta_i ~ N(b_d e_i + b_ind x_ind_i, tau^2)  (median [95% interval])
+  [main prior] indirect b +0.99 [-0.28, +2.14]; P(b>0) 0.95; direct b -0.087 [-0.387, +0.224]; tau 0.030
+      indirect share: point 3.84% / upper 17.89% of total; point 52.0% of industry-specific; both (per-draw median) 6.03%
+  [tau uniform] indirect b +0.98 [-0.41, +2.20]; P(b>0) 0.94; direct b -0.085 [-0.398, +0.250]; tau 0.035
+      indirect share: point 3.73% / upper 18.87% of total; point 48.9% of industry-specific; both (per-draw median) 6.08%
+  [tau half-Cauchy(0.025)] indirect b +1.02 [-0.09, +2.04]; P(b>0) 0.97; direct b -0.092 [-0.356, +0.180]; tau 0.018
+      indirect share: point 4.16% / upper 16.54% of total; point 60.9% of industry-specific; both (per-draw median) 6.02%
+
+## 3. Industry deviations: raw (phase average) vs shrunk, with indirect export exposure
+        x_ind   raw u  shrunk u  main u
+  民生    0.096  +0.029    -0.008  +0.031
+  金屬    0.199  +0.093    +0.088  +0.096
+  非金    0.186  +0.014    +0.049  +0.010
+  器械    0.108  -0.013    -0.024  -0.024
+  批發    0.111  -0.024    -0.014  -0.020
+  零售    0.068  +0.043    +0.004  +0.042
+  電子    0.176  +0.013    +0.023  +0.012
+  服務    0.058  -0.073    -0.057  -0.068
+  營建    0.043  -0.081    -0.061  -0.080
+  corr(x_ind, u): raw phase +0.67, shrunk +0.90, main +0.66

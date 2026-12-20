@@ -1,0 +1,32 @@
+## Common probit shift mu = 0.200 (2022/7-2025/6 minus 2021/1-6, mean of the 9 industries)
+p* = r/(r+LGD): break-even PD. profit: expected one-year profit per 100 lent to the marginal (cutoff) firm.
+
+## 1. Break-even cutoff before and after the common shift (score cutoff unchanged)
+ r_%  LGD_%  p*_%  PD_old_cutoff_%  profit_per100  new_cutoff_basePD_%
+1.35  30.00  4.31             6.48          -0.68                 2.77
+2.00  30.00  6.25             9.11          -0.92                 4.14
+3.00  30.00  9.09            12.82          -1.23                 6.23
+1.35  40.00  3.26             5.02          -0.73                 2.05
+2.00  40.00  4.76             7.10          -0.98                 3.08
+3.00  40.00  6.98            10.07          -1.33                 4.67
+1.35  45.00  2.91             4.52          -0.74                 1.81
+2.00  45.00  4.26             6.41          -1.01                 2.73
+3.00  45.00  6.25             9.11          -1.37                 4.14
+1.35  60.00  2.20             3.49          -0.79                 1.34
+2.00  60.00  3.23             4.96          -1.08                 2.02
+3.00  60.00  4.76             7.10          -1.47                 3.08
+probit shift of the cutoff needed to restore break-even: -0.200 for every r and LGD
+
+## 2. By industry: r = 1.35%, LGD = 45%, p* = 2.913%
+       y      u PD_no_recal_% profit_no_recal PD_common_recal_% profit_common_recal own_cutoff_basePD_%
+民生 0.231  0.031          4.82           -0.88              3.12               -0.10                1.68
+金屬 0.296  0.096          5.51           -1.20              3.61               -0.32                1.43
+非金 0.211  0.010          4.62           -0.79              2.98               -0.03                1.77
+器械 0.176 -0.024          4.30           -0.64              2.76                0.07                1.92
+批發 0.180 -0.020          4.33           -0.66              2.78                0.06                1.91
+零售 0.243  0.042          4.94           -0.94              3.21               -0.14                1.63
+電子 0.212  0.012          4.63           -0.80              3.00               -0.04                1.76
+服務 0.133 -0.068          3.91           -0.46              2.49                0.19                2.14
+營建 0.120 -0.080          3.80           -0.41              2.42                0.23                2.20
+marginal-firm PD: no recalibration 3.80%..5.51%; common recalibration 2.42%..3.61%
+mean |profit| per 100 at the marginal firm: no recalibration 0.75; common recalibration 0.13
